@@ -1,5 +1,5 @@
 ## Dépendance
-* ipython
+* ipython `2.3.0-2`
 
 ## Installation
 L'installation de pyCAF est relativement simple : cloner le dépôt github, mettre en place le fichier de configuration d'ipython puis de mettre à jour le contenu de ce fichier.
