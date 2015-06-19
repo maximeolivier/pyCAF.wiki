@@ -6,6 +6,6 @@ L'installation de pyCAF est relativement simple : cloner le dépôt github, mett
 <pre>
 $ git clone https://github.com/maximeolivier/pyCAF.git̀
 $ cp pyCAF/ressources/00-pyCAF.py ~/.ipython/profile_default/startup/
-$ VAR=$(pwd)/pyCAF && CMD=\'s/sys.path.append(\"\/path\/to\/pyCAF\/repository\")/"$(echo -e "sys.path.append($VAR)")"/\' && print $CMD | xargs sed
+$ VAR=$(pwd)/pyCAF && CMD=\'s/sys.path.append(\"\/path\/to\/pyCAF\/repository\")/$(echo -e "sys.path.append(\"$VAR\")")/\' && print $CMD | xargs sed
 </pre>
 
